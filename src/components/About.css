@@ -1,0 +1,133 @@
+.about {
+  background-color: var(--c-dark-gray);
+  position: relative;
+}
+
+.about-container {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 4rem;
+  align-items: center;
+}
+
+@media (min-width: 992px) {
+  .about-container {
+    grid-template-columns: 4fr 5fr;
+  }
+}
+
+.about-image {
+  position: relative;
+}
+
+.portrait-placeholder {
+  width: 100%;
+  aspect-ratio: 3/4;
+  background-size: cover;
+  background-position: center;
+  border-radius: 8px;
+  box-shadow: 20px 20px 0px var(--c-deep-burgundy);
+  border: 1px solid rgba(212, 175, 55, 0.2);
+}
+
+.experience-badge {
+  position: absolute;
+  bottom: -20px;
+  right: -20px;
+  background-color: var(--c-soft-gold);
+  color: var(--c-midnight-black);
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  border: 5px solid var(--c-dark-gray);
+}
+
+.experience-badge .years {
+  font-family: var(--font-serif);
+  font-size: 2.5rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.experience-badge .text {
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.about-content {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.about-bio {
+  font-size: 1.1rem;
+  color: #d1d5db;
+  line-height: 1.8;
+}
+
+strong {
+  color: var(--c-cream-white);
+  font-weight: 600;
+}
+
+.info-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+  margin-top: 1rem;
+  background-color: rgba(15, 15, 15, 0.5);
+  padding: 2rem;
+  border-radius: 8px;
+  border-left: 3px solid var(--c-deep-burgundy);
+}
+
+@media (min-width: 576px) {
+  .info-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.info-box h4 {
+  font-family: var(--font-sans);
+  font-size: 1.1rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 1rem;
+}
+
+.info-box ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.info-box li {
+  position: relative;
+  padding-left: 1.5rem;
+  color: #9ca3af;
+}
+
+.info-box li::before {
+  content: '▸';
+  position: absolute;
+  left: 0;
+  color: var(--c-soft-gold);
+}
+
+.about-conclusion {
+  font-style: italic;
+  font-size: 1.1rem;
+  border-left: 2px solid var(--c-soft-gold);
+  padding-left: 1.5rem;
+  margin-top: 1rem;
+  color: #e5e7eb;
+}
