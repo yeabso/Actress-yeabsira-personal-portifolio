@@ -136,26 +136,24 @@ h2 {
   transform: scale(1.05);
 }
 
-/* Global Shining Bold Golden Text */
-@keyframes intenseGoldShine {
+/* Subtle Golden Animation */
+@keyframes subtleGoldShine {
   0% {
-    text-shadow: 0 0 5px #D4AF37, 0 0 15px #D4AF37, 0 0 25px #D4AF37;
-    color: #ffd700; /* Bright gold */
+    text-shadow: 0 0 2px rgba(212, 175, 55, 0.5);
+    color: var(--c-soft-gold);
   }
   50% {
-    text-shadow: 0 0 10px #ffdf00, 0 0 30px #ffdf00, 0 0 50px #D4AF37, 0 0 70px #D4AF37;
-    color: #fffacd; /* Light lemon chiffon (intense glowing center) */
+    text-shadow: 0 0 8px rgba(255, 223, 0, 0.6);
+    color: #ffdf00; 
   }
   100% {
-    text-shadow: 0 0 5px #D4AF37, 0 0 15px #D4AF37, 0 0 25px #D4AF37;
-    color: #ffd700;
+    text-shadow: 0 0 2px rgba(212, 175, 55, 0.5);
+    color: var(--c-soft-gold);
   }
 }
 
-body, h1, h2, h3, h4, h5, h6, p, a, span, div, li, strong, em {
-  color: #ffd700 !important;
-  font-weight: 900 !important;
-  animation: intenseGoldShine 2.5s infinite ease-in-out !important;
+h1, h2, h3 {
+  animation: subtleGoldShine 4s infinite ease-in-out;
 }
 
 /* Ensure primary button text remains black for contrast */

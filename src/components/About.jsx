@@ -72,28 +72,28 @@ const About = () => {
                 </div>
               </div>
               <div className="stat-card">
-                <div className="stat-icon"><Bold>📏</Bold></div>
+                <div className="stat-icon">📏</div>
                 <div className="stat-info">
                   <span className="stat-label">Height</span>
-                  <span className="stat-value">5'6"</span>
+                  <span className="stat-value">5'2"</span>
                 </div>
               </div>
               <div className="stat-card">
-                <div className="stat-icon"><Bold>⚖️</Bold></div>
+                <div className="stat-icon">⚖️</div>
                 <div className="stat-info">
                   <span className="stat-label">Weight</span>
                   <span className="stat-value">52 kg</span>
                 </div>
               </div>
               <div className="stat-card">
-                <div className="stat-icon"><Bold>👁️</Bold></div>
+                <div className="stat-icon">👁️</div>
                 <div className="stat-info">
                   <span className="stat-label">Eye Color</span>
                   <span className="stat-value">Dark Brown</span>
                 </div>
               </div>
               <div className="stat-card">
-                <div className="stat-icon"><Bold>✨</Bold></div>
+                <div className="stat-icon">✨</div>
                 <div className="stat-info">
                   <span className="stat-label">Hair Color</span>
                   <span className="stat-value">Light Brown</span>

@@ -18,15 +18,15 @@ const Contact = () => {
           <div ref={addToRefs} className="contact-info fade-in stagger-2">
             <h3>Contact Information</h3>
             <p>Based in Addis Ababa, available for local and international projects.</p>
-            
+
             <div className="info-items">
               <a href="mailto:contact@yeabsirasolomon.com" className="info-item">
                 <Mail className="text-gold" />
-                <span>contact@yeabsirasolomon.com</span>
+                <span>Yeabgod@gmail.com</span>
               </a>
               <a href="#" className="info-item">
                 <Camera className="text-gold" />
-                <span>@yeabsira_actress</span>
+                <span>@yeabsol</span>
               </a>
               <div className="info-item">
                 <MapPin className="text-gold" />
@@ -54,7 +54,7 @@ const Contact = () => {
           </form>
         </div>
       </div>
-      
+
       <footer className="footer">
         <p>&copy; {new Date().getFullYear()} Yeabsira Solomon. All Rights Reserved.</p>
       </footer>

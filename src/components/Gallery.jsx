@@ -3,15 +3,28 @@ import { useIntersectionObserver } from '../hooks/useIntersectionObserver';
 import { X } from 'lucide-react';
 import './Gallery.css';
 
+import img1 from '../assets/gallery-img-1.jpg';
+import img2 from '../assets/gallery-img-2.jpg';
+import img3 from '../assets/gallery-img-3.jpg';
+import img4 from '../assets/gallery-img-4.png';
+import img5 from '../assets/gallery-img-5.png';
+import img6 from '../assets/gallery-img-6.png';
+import img7 from '../assets/gallery-img-7.jpg';
+import img8 from '../assets/gallery-img-8.jpg';
+
 const Gallery = () => {
   const { addToRefs } = useIntersectionObserver();
   const [selectedImage, setSelectedImage] = useState(null);
 
   const images = [
-    { src: 'file:///C:/Users/lenovo/.gemini/antigravity/brain/d34597d9-9c38-49c1-8686-7f633d172000/gallery_1_1775217267669.png', alt: 'Tech Commercial Shot' },
-    { src: 'https://images.unsplash.com/photo-1594908900066-3f47337549d8?auto=format&fit=crop&w=800&q=80', alt: 'Headshot' },
-    { src: 'https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=80', alt: 'Theater Performance' },
-    { src: 'https://images.unsplash.com/photo-1594909122845-11baa439b7bf?auto=format&fit=crop&w=800&q=80', alt: 'Behind the Scenes' }
+    { src: img1, alt: 'Gallery Image 1' },
+    { src: img2, alt: 'Gallery Image 2' },
+    { src: img3, alt: 'Gallery Image 3' },
+    { src: img4, alt: 'Gallery Image 4' },
+    { src: img5, alt: 'Gallery Image 5' },
+    { src: img6, alt: 'Gallery Image 6' },
+    { src: img7, alt: 'Gallery Image 7' },
+    { src: img8, alt: 'Gallery Image 8' }
   ];
 
   return (

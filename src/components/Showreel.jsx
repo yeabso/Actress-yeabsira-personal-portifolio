@@ -17,8 +17,8 @@ const Showreel = () => {
     {
       title: 'Lead Role - Short Film',
       category: 'Short Film',
-      thumb: 'https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=80',
-      link: '#'
+      thumb: '/showreel_cover.png',
+      link: 'https://youtu.be/UnscLgcbSpQ?si=jV5GCu7ljC9dzny6'
     },
     {
       title: 'Tech Commercial',

@@ -8,6 +8,38 @@ const Experience = () => {
 
   const experiences = [
     {
+      year: 'Present',
+      title: 'Tech Project Manager',
+      project: 'Tech Industry',
+      type: 'Professional',
+      description: 'Leading cross-functional teams to deliver innovative technical projects on time and within scope.',
+      link: '#'
+    },
+    {
+      year: 'Present',
+      title: 'Quality Assurance Manager',
+      project: 'Tech Industry',
+      type: 'Professional',
+      description: 'Ensuring the delivery of high-quality software products through rigorous testing, process improvement, and team management.',
+      link: '#'
+    },
+    {
+      year: '2020 - 2024',
+      title: 'BSc Software Engineering',
+      project: 'Wollo University',
+      type: 'Education',
+      description: 'Graduated with a comprehensive degree in Software Engineering, establishing a strong foundation in modern technology and system design.',
+      link: '#'
+    },
+    {
+      year: '2025 - Present ',
+      title: 'Commercial Model & Actor',
+      project: 'Various Brands',
+      type: 'Advertisements',
+      description: 'Featured in national television commercials and digital music videos showcasing versatile acting abilities.',
+      link: '#'
+    },
+    {
       year: '2020 - 2024',
       title: 'Lead Actress And Vice Presidant ',
       project: 'ሙዳይ ወሎ የጥበብ ማዕድ Theater Club',
@@ -32,14 +64,6 @@ const Experience = () => {
       link: '#'
     },
     {
-      year: '2025፟ - Present ',
-      title: 'Commercial Model & Actor',
-      project: 'Various Brands',
-      type: 'Advertisements',
-      description: 'Featured in national television commercials and digital music videos showcasing versatile acting abilities.',
-      link: '#'
-    },
-    {
       year: '2019',
       title: 'Actor in Training',
       project: 'Laureate Acting School',
@@ -53,8 +77,8 @@ const Experience = () => {
     <section id="experience" className="experience section-padding">
       <div className="container">
         <div className="section-header text-center">
-          <h2 ref={addToRefs} className="fade-in">Acting <span className="text-gold">Experience</span></h2>
-          <p ref={addToRefs} className="fade-in stagger-1">A timeline of my journey across stage and screen.</p>
+          <h2 ref={addToRefs} className="fade-in">Professional <span className="text-gold">Journey</span></h2>
+          <p ref={addToRefs} className="fade-in stagger-1">A timeline of my career across technology, stage, and screen.</p>
         </div>
 
         <div className="timeline">
