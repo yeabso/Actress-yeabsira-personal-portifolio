@@ -16,7 +16,7 @@ const Experience = () => {
       link: '#'
     },
     {
-      year: 'Present',
+      year: '2024 - 2025',
       title: 'Quality Assurance Manager',
       project: 'Tech Industry',
       type: 'Professional',
@@ -33,7 +33,7 @@ const Experience = () => {
     },
     {
       year: '2025 - Present ',
-      title: 'Commercial Model & Actor',
+      title: 'Commercial Model & Actress',
       project: 'Various Brands',
       type: 'Advertisements',
       description: 'Featured in national television commercials and digital music videos showcasing versatile acting abilities.',
@@ -58,7 +58,7 @@ const Experience = () => {
     {
       year: '2022',
       title: 'Supporting Role',
-      project: 'Hager Fikir Theate  ሃገር ፍቅር ቴአትር ቤት',
+      project: 'ሃገር ፍቅር ቴአትር ቤት',
       type: 'Theater & Series',
       description: 'Collaborated with historic Hager Fikir Theater for historical drama series and localized stage plays.',
       link: '#'

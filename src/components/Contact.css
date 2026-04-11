@@ -100,3 +100,9 @@ a.info-item:hover {
   color: var(--c-gray-text);
   font-size: 0.9rem;
 }
+
+.developed-by {
+  margin-top: 0.5rem;
+  font-size: 0.85rem;
+  color: rgba(255, 255, 255, 0.5);
+}

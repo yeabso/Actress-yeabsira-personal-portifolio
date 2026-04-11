@@ -57,6 +57,7 @@ const Contact = () => {
 
       <footer className="footer">
         <p>&copy; {new Date().getFullYear()} Yeabsira Solomon. All Rights Reserved.</p>
+        <p className="developed-by">Powered & Developed by <span className="text-gold">SolAl Tech</span></p>
       </footer>
     </section>
   );

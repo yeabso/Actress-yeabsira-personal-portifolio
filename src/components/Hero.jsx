@@ -31,7 +31,7 @@ const Hero = () => {
         </h1>
 
         <p ref={addToRefs} className="fade-in stagger-2 tagline">
-          "Passionate storyteller bringing characters to life."
+          "Passionate storyteller and Tech-savy profetional bringing characters to life."
         </p>
 
         <div ref={addToRefs} className="fade-in stagger-3 hero-actions">

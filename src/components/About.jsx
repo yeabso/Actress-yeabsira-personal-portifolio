@@ -57,6 +57,7 @@ const About = () => {
                 <li>Quality Assurance Manager</li>
                 <li>UI/UX Designer</li>
                 <li>Tech Project Manager</li>
+                <li>Web Developer</li>
               </ul>
             </div>
           </div>

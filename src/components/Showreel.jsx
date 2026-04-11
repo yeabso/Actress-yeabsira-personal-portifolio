@@ -21,7 +21,7 @@ const Showreel = () => {
       link: 'https://youtu.be/UnscLgcbSpQ?si=jV5GCu7ljC9dzny6'
     },
     {
-      title: 'Tech Commercial',
+      title: 'Tv Commercials',
       category: 'Advertisement',
       thumb: 'https://images.unsplash.com/photo-1533669955142-6a73332af4db?auto=format&fit=crop&w=800&q=80',
       link: '#'
@@ -38,11 +38,11 @@ const Showreel = () => {
 
         <div className="video-grid">
           {videos.map((vid, index) => (
-            <a 
-              key={index} 
-              href={vid.link} 
-              target="_blank" 
-              rel="noreferrer" 
+            <a
+              key={index}
+              href={vid.link}
+              target="_blank"
+              rel="noreferrer"
               className={`video-card fade-in stagger-${index + 1}`}
               ref={addToRefs}
             >
